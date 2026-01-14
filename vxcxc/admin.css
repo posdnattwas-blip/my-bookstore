@@ -1,0 +1,168 @@
+/* Admin Pro Styles */
+:root {
+    --glass-bg: rgba(20, 20, 30, 0.7);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --card-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    --primary-gradient: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    --accent-gradient: linear-gradient(135deg, #10b981 0%, #059669 100%);
+}
+
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.stat-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+    padding: 30px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: var(--card-shadow);
+    position: relative;
+    overflow: hidden;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(45deg, rgba(255,255,255,0.03) 0%, transparent 100%);
+    pointer-events: none;
+}
+
+.stat-card:hover { 
+    transform: translateY(-8px); 
+    border-color: rgba(99, 102, 241, 0.4);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.stat-icon {
+    width: 64px; height: 64px;
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(79, 70, 229, 0.2));
+    border: 1px solid rgba(99, 102, 241, 0.2);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: #818cf8;
+    box-shadow: inset 0 0 15px rgba(99, 102, 241, 0.1);
+}
+
+.stat-info h3 { 
+    font-size: 0.85rem; 
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted); 
+    margin-bottom: 8px; 
+}
+
+.stat-info p { 
+    font-size: 1.8rem; 
+    font-weight: 700; 
+    background: linear-gradient(to right, #fff, #cbd5e1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.trend { 
+    font-size: 0.85rem; 
+    font-weight: 600; 
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.trend.up { background: rgba(16, 185, 129, 0.15); color: #34d399; }
+.trend.down { background: rgba(244, 63, 94, 0.15); color: #fb7185; }
+
+/* Table Enhancements */
+.admin-table-section, .glass-card {
+    padding: 35px;
+    border-radius: 24px;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--card-shadow);
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+     border-color: rgba(255,255,255,0.15);
+}
+
+.section-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    background: linear-gradient(to right, #fff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+}
+
+.admin-table { width: 100%; border-collapse: separate; border-spacing: 0 10px; }
+
+.admin-table th {
+    text-align: left;
+    padding: 15px 25px;
+    color: var(--text-muted);
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.admin-table tbody tr {
+    background: rgba(255, 255, 255, 0.02);
+    transition: all 0.2s ease;
+}
+
+.admin-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transform: scale(1.005);
+}
+
+.admin-table td {
+    padding: 20px 25px;
+    border: none;
+}
+
+.admin-table td:first-child { border-radius: 12px 0 0 12px; }
+.admin-table td:last-child { border-radius: 0 12px 12px 0; }
+
+.status-badge {
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.status-instock { 
+    background: rgba(16, 185, 129, 0.1); 
+    color: #34d399; 
+    border: 1px solid rgba(16, 185, 129, 0.2);
+}
+
+.status-low { 
+    background: rgba(245, 158, 11, 0.1); 
+    color: #fbbf24; 
+    border: 1px solid rgba(245, 158, 11, 0.2);
+}
+
+.status-borrowed { 
+    background: rgba(99, 102, 241, 0.1); 
+    color: #818cf8; 
+    border: 1px solid rgba(99, 102, 241, 0.2);
+}
+

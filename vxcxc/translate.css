@@ -1,0 +1,59 @@
+/* Google Translate specific overrides for Premium Look */
+.goog-te-banner-frame.skiptranslate {
+    display: none !important;
+}
+
+body {
+    top: 0px !important;
+}
+
+#google_translate_element {
+    /* Position it nicely in the UI */
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.goog-te-gadget-simple {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    padding: 8px 12px !important;
+    border-radius: 20px !important;
+    font-size: 14px !important;
+    line-height: 20px !important;
+    display: inline-block;
+    cursor: pointer;
+    zoom: 1;
+    transition: all 0.3s ease;
+}
+
+.goog-te-gadget-simple:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.goog-te-gadget-simple img {
+    display: none !important;
+    /* Hide Google Icon */
+}
+
+.goog-te-menu-value span {
+    color: #fff !important;
+    font-family: 'Outfit', sans-serif !important;
+    font-weight: 500 !important;
+    border: none !important;
+}
+
+.goog-te-menu-value span:last-child {
+    display: none !important;
+    /* Hide arrow */
+}
+
+/* Add a globe icon before */
+.goog-te-gadget-simple::before {
+    content: "\f0ac";
+    /* FontAwesome Globe */
+    font-family: "Font Awesome 5 Free";
+    font-weight: 900;
+    margin-right: 8px;
+    color: #fff;
+}
